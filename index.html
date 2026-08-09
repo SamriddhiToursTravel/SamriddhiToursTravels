@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Samriddhi Tour's & Travel's - trusted taxi and travel service in Varanasi for 10+ years.">
+<title>Samriddhi Tour's & Travel's | Varanasi</title>
+<style>
+:root{--g:#f4b51b;--g2:#ffd65c;--b:#030303;--c:#0d0d0d;--m:#bcbcbc;--l:rgba(244,181,27,.3)}
+*{box-sizing:border-box;scroll-behavior:smooth}body{margin:0;background:var(--b);color:#fff;font-family:Arial,sans-serif;overflow-x:hidden}a{text-decoration:none;color:inherit}
+nav{position:fixed;z-index:10;top:0;left:0;right:0;padding:10px 5%;display:flex;align-items:center;justify-content:space-between;background:rgba(0,0,0,.72);backdrop-filter:blur(16px);border-bottom:1px solid var(--l);transition:.3s}
+nav.scrolled{background:rgba(0,0,0,.96);box-shadow:0 8px 30px #000}.brand{display:flex;align-items:center;gap:10px;color:var(--g);font-family:Georgia,serif;font-weight:bold;font-size:1.15rem}.brand img{width:48px;height:48px;object-fit:cover;border-radius:50%;border:1px solid var(--g)}.brand small{display:block;color:#fff;font:700 .48rem Arial;letter-spacing:2px;margin-top:3px}
+.links{display:flex;gap:20px;font-size:.85rem}.links a:hover{color:var(--g)}.menu{display:none;background:none;border:1px solid var(--g);color:var(--g);padding:7px 10px;border-radius:8px}
+.hero{min-height:100vh;padding:125px 6% 65px;display:flex;align-items:center;position:relative;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.88) 43%,rgba(0,0,0,.28)),url("assets/samriddhi-poster.png") center/cover no-repeat}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 65%,#030303 100%)}.hero>div{position:relative;z-index:1;max-width:800px;animation:up .9s ease}
+.kicker{color:var(--g);font-size:.75rem;font-weight:800;letter-spacing:4px;text-transform:uppercase}h1{font:700 clamp(3rem,8vw,6.6rem)/.9 Georgia,serif;margin:16px 0 22px}h1 em{color:var(--g);font-style:normal}.hero p{max-width:680px;color:#eee;line-height:1.7;font-size:1.1rem}
+.btns{display:flex;gap:11px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-flex;align-items:center;gap:7px;padding:13px 19px;border:1px solid var(--g);border-radius:9px;font-weight:800;transition:.25s}.gold{background:linear-gradient(135deg,var(--g),var(--g2));color:#000}.dark{background:#090909}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(244,181,27,.2)}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;color:#ddd;font-size:.9rem}.trust b{color:var(--g)}
+section{padding:85px 7%}.darksec{background:#070707}.head{text-align:center;max-width:720px;margin:0 auto 45px}.head h2{font:700 clamp(2.2rem,5vw,4rem) Georgia,serif;margin:10px 0}.head p{color:var(--m);line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.card{background:linear-gradient(145deg,#151515,#080808);border:1px solid var(--l);padding:27px;border-radius:16px;min-height:190px;transition:.3s}.card:hover{transform:translateY(-8px);border-color:var(--g);box-shadow:0 18px 40px #000}.icon{font-size:2rem;color:var(--g);margin-bottom:13px}.card h3{margin:0 0 8px}.card p{color:#aaa;line-height:1.55;font-size:.9rem}
+.features{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--l);border-radius:16px;overflow:hidden}.feature{text-align:center;padding:25px;background:#090909;border-right:1px solid var(--l)}.feature:last-child{border:0}.feature strong{display:block;color:var(--g);margin-bottom:7px}.feature span{color:#aaa;font-size:.85rem}
+.booking{background:linear-gradient(rgba(0,0,0,.84),rgba(0,0,0,.94)),url("assets/samriddhi-poster.png") center/cover fixed}.box{max-width:1000px;margin:auto;text-align:center;padding:45px;border:1px solid var(--l);border-radius:22px;background:rgba(5,5,5,.82)}.contacts{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px 0}.contact{padding:16px 20px;border:1px solid var(--l);border-radius:12px;background:#0a0a0a}.contact small{display:block;color:#999;margin-bottom:5px}.socials{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}
+footer{padding:45px 7%;text-align:center;border-top:1px solid var(--l);background:#020202}.address{color:#aaa;margin:14px 0 20px}.float{position:fixed;right:20px;bottom:20px;z-index:9;background:#20c967;padding:14px 19px;border-radius:50px;font-weight:900;box-shadow:0 10px 30px #000;animation:pulse 2.5s infinite}
+.reveal{opacity:0;transform:translateY(25px);transition:.75s}.reveal.show{opacity:1;transform:none}@keyframes up{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}@keyframes pulse{50%{box-shadow:0 10px 35px rgba(32,201,103,.4)}}
+@media(max-width:900px){.grid,.features{grid-template-columns:repeat(2,1fr)}.links{display:none}.menu{display:block}.links.open{display:flex;position:absolute;top:68px;left:0;right:0;padding:20px 6%;background:#050505;flex-direction:column;border-bottom:1px solid var(--l)}}
+@media(max-width:600px){section{padding:65px 5%}.grid,.features{grid-template-columns:1fr}.hero{padding:110px 6% 55px}.hero p{font-size:1rem}h1{font-size:3.6rem}.feature{border-right:0;border-bottom:1px solid var(--l)}.feature:last-child{border-bottom:0}}
+</style>
+</head>
+<body>
+<nav id="nav">
+<a class="brand" href="#home"><img src="assets/samriddhi-logo.jpg" alt="Samriddhi logo"><span>SAMRIDDHI<small>TOUR'S & TRAVEL'S</small></span></a>
+<button class="menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+<div class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#why">Why Us</a><a href="#booking">Book Now</a><a href="https://www.instagram.com/deepak_singh_5006?igsh=NWtlbWV3bGZxZm93" target="_blank">Instagram</a></div>
+</nav>
+
+<section class="hero" id="home"><div>
+<div class="kicker">Your Trusted Travel Partner in Kashi • Varanasi</div>
+<h1>Safe.<br>Comfortable &<br><em>Affordable.</em></h1>
+<p>Premium local and outstation taxi services, airport transfers and Kashi Vishwanath darshan packages, backed by 10+ years of experience in Varanasi.</p>
+<div class="btns">
+<a class="btn gold" href="https://wa.me/918115052786?text=Hello%20Samriddhi%20Travels,%20I%20want%20to%20book%20a%20ride." target="_blank">💬 WhatsApp</a>
+<a class="btn dark" href="tel:+919305521376">☎ Call</a>
+<a class="btn dark" href="https://jsdl.in/RSL-XPT1786261469" target="_blank">⭐ Justdial</a>
+<a class="btn dark" href="https://maps.app.goo.gl/uzB2UKbo6oryKBFfA?g_st=iw" target="_blank">📍 Google Maps</a>
+</div>
+<div class="trust"><span><b>10+</b> Years Experience</span><span><b>24/7</b> Service</span><span><b>✓</b> Professional Drivers</span></div>
+</div></section>
+
+<section class="darksec reveal" id="services"><div class="head"><div class="kicker">Our Services</div><h2>Travel Kashi with ease.</h2><p>Reliable rides for pilgrims, families, tourists and business travellers.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">🚕</div><h3>Local & Outstation</h3><p>Comfortable taxi service for Varanasi and journeys beyond the city.</p></div>
+<div class="card"><div class="icon">✈️</div><h3>Airport Pick & Drop</h3><p>Convenient airport transfers designed around your travel schedule.</p></div>
+<div class="card"><div class="icon">🛕</div><h3>Kashi Vishwanath</h3><p>Darshan and local sightseeing packages for a smoother Kashi visit.</p></div>
+<div class="card"><div class="icon">🕐</div><h3>24/7 Service</h3><p>Need a ride early morning or late night? Contact us anytime.</p></div>
+</div></section>
+
+<section class="reveal" id="why"><div class="head"><div class="kicker">Why Choose Us</div><h2>Built around your comfort.</h2><p>Dependable service, professional drivers and sensible rates.</p></div>
+<div class="features">
+<div class="feature"><strong>🛡 Clean & Sanitized</strong><span>Cars maintained with passenger comfort in mind.</span></div>
+<div class="feature"><strong>👨‍✈️ Experienced Drivers</strong><span>Professional drivers familiar with Varanasi.</span></div>
+<div class="feature"><strong>₹ Reasonable Rates</strong><span>Comfortable travel without unnecessary extras.</span></div>
+<div class="feature"><strong>👍 Customer First</strong><span>Your satisfaction is our priority.</span></div>
+</div></section>
+
+<section class="booking reveal" id="booking"><div class="box">
+<div class="kicker">Ready to Ride?</div><h2>Book your Varanasi ride.</h2><p style="color:#bbb;line-height:1.7">Message us on WhatsApp for quick booking and availability, call directly, or find us online.</p>
+<div class="contacts">
+<div class="contact"><small>WhatsApp / Booking</small><strong>8115052786</strong></div>
+<div class="contact"><small>Phone</small><strong>9305521376</strong></div>
+<div class="contact"><small>Email</small><strong>Samriddhitourstravel@gmail.com</strong></div>
+</div>
+<div class="btns" style="justify-content:center">
+<a class="btn gold" href="https://wa.me/918115052786?text=Hello%20Samriddhi%20Travels,%20I%20want%20to%20book%20a%20ride." target="_blank">💬 WhatsApp Us</a>
+<a class="btn dark" href="mailto:Samriddhitourstravel@gmail.com">✉ Email Us</a>
+<a class="btn dark" href="https://jsdl.in/RSL-XPT1786261469" target="_blank">⭐ Justdial</a>
+<a class="btn dark" href="https://maps.app.goo.gl/uzB2UKbo6oryKBFfA?g_st=iw" target="_blank">📍 Google Maps</a>
+</div>
+<div class="socials">
+<a class="btn dark" href="https://www.instagram.com/deepak_singh_5006?igsh=NWtlbWV3bGZxZm93" target="_blank">📸 Instagram</a>
+</div>
+</div></section>
+
+<footer>
+<div class="brand" style="justify-content:center"><img src="assets/samriddhi-logo.jpg" alt="Samriddhi logo"><span>SAMRIDDHI<small>TOUR'S & TRAVEL'S</small></span></div>
+<div class="address">📍 J11/70 Nati Imli, Varanasi, Uttar Pradesh • Serving Varanasi for 10+ years</div>
+<a href="mailto:Samriddhitourstravel@gmail.com" style="color:#f4b51b">✉ Samriddhitourstravel@gmail.com</a>
+<p style="color:#666;font-size:.8rem">© <span id="year"></span> Samriddhi Tour's & Travel's</p>
+</footer>
+
+<a class="float" href="https://wa.me/918115052786?text=Hello%20Samriddhi%20Travels,%20I%20want%20to%20book%20a%20ride." target="_blank">💬 WhatsApp</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('scrolled',scrollY>30));
+const o=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('show')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(x=>o.observe(x));
+</script>
+</body>
+</html>
